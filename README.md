@@ -1,46 +1,58 @@
 <div align="center">
 
-# Mohammad Jakaria Hossain
+# Jakaria Hossain
 
-### Full-Stack Software Engineer | .NET • Angular • SQL Server
+### Experienced Full-Stack Software Engineer
 
-Building reliable software and exploring responsible AI applications.
+**Enterprise applications · .NET & Angular · Software modernization · Responsible AI**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-2563eb?style=for-the-badge)](https://hossainmjakaria.github.io/)
+Software engineering career since 2009.
+
+[![Portfolio](https://img.shields.io/badge/Personal_Portfolio-2563eb?style=for-the-badge)](https://hossainmjakaria.github.io/)
+[![GitHub](https://img.shields.io/badge/Public_Repositories-24292f?style=for-the-badge&logo=github)](https://github.com/hossainmjakaria?tab=repositories)
 
 </div>
 
-## About me
+## Professional profile
 
-I am a software engineer with experience in enterprise application development, backend services, web interfaces, and relational databases. My interests include software architecture, modernization, and responsible AI.
+I build and maintain business-critical software across the full application stack, with a career that began in 2009. My experience spans enterprise application development, backend business logic, responsive web interfaces, database integration, and application modernization.
 
-## Technical expertise
+My core strengths are developing maintainable .NET applications, connecting business requirements to technical solutions, and working with established systems. I am also exploring practical, responsible applications of AI in healthcare.
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square)
+## Core engineering expertise
 
-## Professional experience
+| Area | Technologies and focus |
+| --- | --- |
+| Backend engineering | C#, .NET, ASP.NET MVC, REST APIs, background processing |
+| Frontend engineering | Angular, TypeScript, JavaScript, HTML, CSS |
+| Data and integration | SQL Server, relational data, application and API integration |
+| Development tools | Git, Docker, Visual Studio, Visual Studio Code |
+| Cloud and architecture | Azure, modular design, maintainability |
+| Research interests | Applied AI, healthcare technology, human-reviewed workflows |
 
-- **CIP Inc.** — Software Developer
-- **IQVIA** — Applications Development Specialist and Senior Software Development Analyst
+## Career highlights
 
-## Projects and interests
+- **CIP Inc. — Software Developer** (May 2024–Present): Full-stack enterprise software development using C#, .NET, Angular, TypeScript and SQL Server.
+- **IQVIA — Senior Software Development Analyst** (promoted in 2022): Progressed from Applications Development Specialist through enterprise application development roles.
+- **Earlier engineering experience:** Mir Technologies, Cranium Soft, LeadSoft Bangladesh and Implevista.
 
-- Enterprise application modernization
-- Full-stack application development and API integration
-- AI-assisted clinical documentation research and synthetic-data prototyping
+## Selected areas of work
 
-## Education and credentials
+### Enterprise application modernization
+Modular application components, backend workflows, business logic, web interfaces, and database integration.
+
+### Full-stack software engineering
+Designing and developing application features that connect APIs, data access, and user-facing experiences.
+
+### AI-assisted clinical documentation
+Personal research and development exploring synthetic-data prototypes and clinician-reviewed documentation workflows. This is research-stage work, not a deployed clinical product.
+
+## Education and recognition
 
 - Master's degree
-- Microsoft exam 486: Developing ASP.NET MVC Web Applications
+- Microsoft Exam 486 — Developing ASP.NET MVC Web Applications (2019)
 - IQVIA Gold Impact Program recognition
 
 ## Connect
 
-[GitHub repositories](https://github.com/hossainmjakaria?tab=repositories) · [Portfolio](https://hossainmjakaria.github.io/)
+[Personal portfolio](https://hossainmjakaria.github.io/) · [Public repositories](https://github.com/hossainmjakaria?tab=repositories)
