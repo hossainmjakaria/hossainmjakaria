@@ -38,7 +38,6 @@ I am a software engineer with experience in enterprise application development, 
 ## Education and credentials
 
 - Master's degree
-- Microsoft Certified: Azure Fundamentals
 - Microsoft exam 486: Developing ASP.NET MVC Web Applications
 - IQVIA Gold Impact Program recognition
 
