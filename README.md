@@ -9,7 +9,7 @@
 Software Engineering Experience Since 2009
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge)](https://hossainmjakaria.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge)](https://www.linkedin.com/in/jakariahossain84/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge)](https://www.linkedin.com/in/jakariahossain14/)
 [![GitHub](https://img.shields.io/badge/GITHUB-343941?style=for-the-badge&logo=github)](https://github.com/hossainmjakaria?tab=repositories)
 
 </div>
